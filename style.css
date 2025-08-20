@@ -1,0 +1,35 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  margin-top: 15px;
+  margin-left: 40px;
+}
+.user-name {
+  font-style: italic;
+  font-size: 20px;
+  color: blue;
+}
+.user-age {
+  font-style: italic;
+  font-size: 20px;
+  color: blue;
+}
+.btn {
+  padding: 10px 50px;
+  font-size: 20px;
+}
+
+#name {
+  margin-top: 5px;
+  border: black solid 2px;
+  padding: 8px;
+}
+
+#age {
+  margin-top: 5px;
+  border: black solid 2px;
+  padding: 8px;
+}
